@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Symon Regie Alisasis | Portfolio</title>
+	<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500&family=Modak&display=swap">
+	<link rel="stylesheet" href="./dist/output.css">
+	<script src="./src/main.js" defer></script>
+</head>
+<body class="min-h-screen bg-[#1B1C1D] bg-[radial-gradient(ellipse_at_top,#52A53540,transparent_60%)] bg-no-repeat font-body text-white antialiased">
+
+	<div id="loader" role="status" aria-label="Loading" class="fixed inset-0 z-[100] flex flex-col items-center justify-center gap-8 bg-[#1B1C1D] transition-opacity duration-500">
+		<span class="font-bubble inline-block -rotate-3 rounded-md border-b-4 border-[#2D6A1F] bg-[#52A535] px-6 py-2 text-6xl leading-none text-white">SRA</span>
+		<div class="flex gap-2" aria-hidden="true">
+			<span class="size-2.5 rounded-full bg-[#52A535] motion-safe:animate-bounce"></span>
+			<span class="size-2.5 rounded-full bg-[#52A535] motion-safe:animate-bounce [animation-delay:150ms]"></span>
+			<span class="size-2.5 rounded-full bg-[#52A535] motion-safe:animate-bounce [animation-delay:300ms]"></span>
+		</div>
+	</div>
+	<noscript><style>#loader { display: none; }</style></noscript>
+
+	<header data-hidden="false" class="sticky top-4 z-50 px-4 transition-[transform,translate,opacity] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] data-[hidden=true]:-translate-y-[130%] data-[hidden=true]:opacity-0 data-[hidden=true]:pointer-events-none">
+		<nav class="mx-auto flex max-w-246 items-center justify-between gap-4 rounded-md border-b-4 border-[#1A1A1A] bg-[#313233] py-2 pl-2 pr-6 transition-shadow data-[scrolled=true]:shadow-[0_8px_24px_rgba(0,0,0,0.5)]">
+			<a href="#top" class="font-bubble inline-block -rotate-3 rounded-md border-b-4 border-[#2D6A1F] bg-[#52A535] px-4 py-1 text-3xl leading-none text-white transition hover:rotate-0">SRA</a>
+			<div class="flex gap-6 text-sm font-medium uppercase tracking-wider">
+				<a href="#about" class="py-2 transition hover:text-[#6FCB4B]">About</a>
+				<a href="#work" class="py-2 transition hover:text-[#6FCB4B]">Work</a>
+				<a href="#skills" class="py-2 transition hover:text-[#6FCB4B]">Skills</a>
+				<a href="#contact" class="py-2 transition hover:text-[#6FCB4B]">Contact</a>
+			</div>
+		</nav>
+	</header>
+
+	<main class="mx-auto max-w-5xl px-5">
+
+		<section id="top" class="grid items-center gap-10 pb-55 pt-20 md:grid-cols-[1.4fr_1fr]">
+			<div>
+				<p class="font-mono text-sm uppercase tracking-widest text-[#6FCB4B]">IT student · Aspiring Fullstack Developer</p>
+				<h1 class="display mt-5 text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">Building dependable software, one project at a time.</h1>
+				<p class="mt-6 max-w-xl text-lg leading-relaxed text-[#B4B8BC]">I’m Symon, an IT student focused on programming. Open to internships and junior backend/fullstack roles.</p>
+				<div class="mt-9 flex flex-wrap gap-4">
+					<a href="#work" class="inline-flex min-h-12 items-center rounded-md bg-[#52A535] px-6 font-medium text-[#0F1A0B] shadow-[0_4px_0_#2D6A1F] transition hover:translate-y-0.5 hover:shadow-[0_2px_0_#2D6A1F]">View projects</a>
+					<a href="./files/resume.pdf" download="resume.pdf" class="inline-flex min-h-12 items-center rounded-md border border-[#4A4B4C] bg-[#313233] px-6 font-medium shadow-[0_4px_0_#141414] transition hover:translate-y-0.5 hover:shadow-[0_2px_0_#141414]">Download resume</a>
+				</div>
+			</div>
+			<aside class="mx-auto w-full max-w-60 md:ml-auto md:mr-4">
+				<figure class="-rotate-3 rounded-md border-b-4 border-[#285c1d] bg-[#458a2c] p-2 transition hover:rotate-0">
+					<img src="./images/symon.png" alt="Portrait of Symon" width="600" height="750" fetchpriority="high" class="aspect-4/5 w-full rounded object-cover object-top">
+				</figure>
+			</aside>
+		</section>
+
+		<section id="about" class="scroll-mt-28 pb-55">
+			<p class="font-mono text-sm uppercase tracking-widest text-[#6FCB4B]">01 — About</p>
+			<div class="mt-3 grid gap-6 md:grid-cols-[1fr_1.6fr] md:gap-12">
+				<h2 class="display text-3xl font-extrabold tracking-tight sm:text-4xl">A bit about me.</h2>
+				<div class="space-y-4 border-l-4 border-[#52A535] pl-6 text-lg leading-relaxed text-[#B4B8BC]">
+					<p>I'm a BSIT student who likes building the logic behind things: databases, accounts, and the parts that have to work.</p>
+					<p>Outside of class I build web projects for fun, like a mock Minecraft launcher site and small browser games.</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="work" class="scroll-mt-28 pb-50">
+			<p class="font-mono text-sm uppercase tracking-widest text-[#6FCB4B]">02 — Projects</p>
+			<h2 class="display mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Selected work</h2>
+
+			<div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+				<article class="flex flex-col justify-between gap-5 rounded-md border border-[#3A3B3C] border-b-4 border-b-[#141414] bg-[#262728] p-6">
+					<div>
+						<div class="flex flex-wrap items-center justify-between gap-2">
+							<h3 class="display text-lg font-extrabold">Kissy Cafe Inventory System</h3>
+							<span class="rounded bg-[#2D6A1F] px-2.5 py-0.5 text-xs font-medium uppercase tracking-wider">Group project</span>
+						</div>
+						<p class="mt-3 text-sm leading-relaxed text-[#B4B8BC]">An inventory system for a cafe with user accounts, login, and registration.</p>
+						<p class="mt-4 font-mono text-xs text-[#6FCB4B]">HTML · Tailwind · JavaScript · Django · MySQL</p>
+					</div>
+					<button type="button" data-gallery="kissy" class="inline-flex min-h-11 items-center justify-center rounded-md border border-[#4A4B4C] bg-[#313233] px-5 text-sm font-medium shadow-[0_4px_0_#141414] transition hover:translate-y-0.5 hover:shadow-[0_2px_0_#141414]">View images</button>
+				</article>
+				<article class="flex flex-col justify-between gap-5 rounded-md border border-[#3A3B3C] border-b-4 border-b-[#141414] bg-[#262728] p-6">
+					<div>
+						<div class="flex flex-wrap items-center justify-between gap-2">
+							<h3 class="display text-lg font-extrabold">ColdLauncher</h3>
+							<span class="rounded bg-[#2D6A1F] px-2.5 py-0.5 text-xs font-medium uppercase tracking-wider">Finished</span>
+						</div>
+						<p class="mt-3 text-sm leading-relaxed text-[#B4B8BC]">A mock website for a fictional Minecraft launcher.</p>
+						<p class="mt-4 font-mono text-xs text-[#6FCB4B]">HTML · Tailwind · CSS · JavaScript</p>
+					</div>
+					<button type="button" data-gallery="cl" class="inline-flex min-h-11 items-center justify-center rounded-md border border-[#4A4B4C] bg-[#313233] px-5 text-sm font-medium shadow-[0_4px_0_#141414] transition hover:translate-y-0.5 hover:shadow-[0_2px_0_#141414]">View images</button>
+				</article>
+			</div>
+
+		</section>
+
+		<section id="skills" class="scroll-mt-28 pb-50">
+			<p class="font-mono text-sm uppercase tracking-widest text-[#6FCB4B]">03 — Skills</p>
+			<h2 class="display mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">What I work with</h2>
+			<div class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+				<div>
+					<h3 class="font-medium">Backend and Data</h3>
+					<ul class="mt-3 flex flex-wrap gap-2 text-sm">
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">Django</li>
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">MySQL</li>
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">PostgreSQL</li>
+					</ul>
+				</div>
+				<div>
+					<h3 class="font-medium">Frontend</h3>
+					<ul class="mt-3 flex flex-wrap gap-2 text-sm">
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">HTML</li>
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">Tailwind</li>
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">CSS</li>
+					</ul>
+				</div>
+				<div>
+					<h3 class="font-medium">Languages</h3>
+					<ul class="mt-3 flex flex-wrap gap-2 text-sm">
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">JavaScript</li>
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">Python</li>
+					</ul>
+				</div>
+				<div>
+					<h3 class="font-medium">Other</h3>
+					<ul class="mt-3 flex flex-wrap gap-2 text-sm">
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">Git</li>
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">GitHub</li>
+						<li class="rounded border border-[#3A3B3C] bg-[#262728] px-3 py-1">Figma</li>
+					</ul>
+				</div>
+			</div>
+
+			<div class="mt-14 border-t border-[#3A3B3C] pt-10">
+				<h3 class="font-mono text-sm uppercase tracking-widest text-[#6FCB4B]">Education</h3>
+				<div class="mt-5 flex flex-wrap justify-between gap-2">
+					<p class="font-medium">Bachelor of Science in Information Technology, Filamer Christian University</p>
+					<p class="text-[#B4B8BC]">2024 – Present</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="scroll-mt-28 pb-50">
+			<p class="font-mono text-sm uppercase tracking-widest text-[#6FCB4B]">04 — Contact</p>
+			<div class="mt-3 grid gap-10 md:grid-cols-[1fr_1.2fr] md:gap-12">
+				<div>
+					<h2 class="display text-3xl font-extrabold tracking-tight sm:text-4xl">Let’s talk.</h2>
+					<p class="mt-4 max-w-sm leading-relaxed text-[#B4B8BC]">Open to internships and junior backend or fullstack roles. Email is the quickest way to reach me.</p>
+				</div>
+
+					<ul class="space-y-4">
+						<li>
+							<a href="mailto:alisasissymon0@gmail.com" class="group flex min-h-16 items-center justify-between gap-4 rounded-md border border-[#3A3B3C] bg-[#262728] px-6 py-3 shadow-[0_4px_0_#141414] transition hover:translate-y-0.5 hover:shadow-[0_2px_0_#141414]">
+								<span class="min-w-0">
+									<span class="block font-mono text-xs uppercase tracking-widest text-[#6FCB4B]">Email</span>
+									<span class="mt-1 block truncate font-medium transition group-hover:text-[#6FCB4B]">alisasissymon0@gmail.com</span>
+								</span>
+								<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6 shrink-0 transition group-hover:text-[#6FCB4B]">
+									<rect width="20" height="16" x="2" y="4" rx="2" />
+									<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+								</svg>
+							</a>
+						</li>
+						<li>
+							<a href="https://github.com/symnnnn" target="_blank" rel="noopener noreferrer" class="group flex min-h-16 items-center justify-between gap-4 rounded-md border border-[#3A3B3C] bg-[#262728] px-6 py-3 shadow-[0_4px_0_#141414] transition hover:translate-y-0.5 hover:shadow-[0_2px_0_#141414]">
+								<span class="min-w-0">
+									<span class="block font-mono text-xs uppercase tracking-widest text-[#6FCB4B]">GitHub</span>
+									<span class="mt-1 block truncate font-medium transition group-hover:text-[#6FCB4B]">github.com/symnnnn</span>
+								</span>
+								<svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" class="size-6 shrink-0 transition group-hover:text-[#6FCB4B]">
+									<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+								</svg>
+							</a>
+						</li>
+						<li>
+							<a href="https://www.linkedin.com/in/symon-alisasis-5a8073452/" target="_blank" rel="noopener noreferrer" class="group flex min-h-16 items-center justify-between gap-4 rounded-md border border-[#3A3B3C] bg-[#262728] px-6 py-3 shadow-[0_4px_0_#141414] transition hover:translate-y-0.5 hover:shadow-[0_2px_0_#141414]">
+								<span class="min-w-0">
+									<span class="block font-mono text-xs uppercase tracking-widest text-[#6FCB4B]">LinkedIn</span>
+									<span class="mt-1 block truncate font-medium transition group-hover:text-[#6FCB4B]">linkedin.com/in/symon-alisasis</span>
+								</span>
+								<svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" class="size-6 shrink-0 transition group-hover:text-[#6FCB4B]">
+									<path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+								</svg>
+							</a>
+						</li>
+					</ul>
+
+			</div>
+		</section>
+			
+		<footer class="border-t border-[#3A3B3C] px-5 py-8 text-center text-sm text-[#B4B8BC]">
+			<p>2026 Symon Regie Alisasis. All rights reserved.</p>
+		</footer>
+
+	</main>
+</body>
+</html>

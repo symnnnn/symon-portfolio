@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-bubble: "Modak", cursive;
+}
+
+html { scrollbar-gutter: stable; }
+
+#gallery::backdrop {
+	background: rgb(0 0 0 / 0.75);
+	backdrop-filter: blur(4px);
+}
+
+@keyframes gallery-in { from { opacity: 0; transform: translateY(1rem) scale(0.97); } }
+@keyframes gallery-out { to { opacity: 0; transform: translateY(1rem) scale(0.97); } }
+@keyframes backdrop-in { from { opacity: 0; } }
+@keyframes backdrop-out { to { opacity: 0; } }
+
+@media (prefers-reduced-motion: no-preference) {
+	#gallery[open] { animation: gallery-in 0.25s ease; }
+	#gallery[open]::backdrop { animation: backdrop-in 0.25s ease; }
+	#gallery.closing { animation: gallery-out 0.2s ease forwards; }
+	#gallery.closing::backdrop { animation: backdrop-out 0.2s ease forwards; }
+}

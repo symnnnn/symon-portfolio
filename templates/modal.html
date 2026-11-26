@@ -1,0 +1,13 @@
+<dialog id="gallery" class="m-auto w-[min(92vw,56rem)] rounded-md border border-[#3A3B3C] border-b-4 border-b-[#141414] bg-[#262728] p-0 text-white">
+	<div class="p-3">
+		<div class="relative">
+			<img data-img src="" alt="" class="max-h-[70svh] w-full rounded border border-[#3A3B3C] bg-[#1B1C1D] object-contain">
+
+			<button type="button" data-close aria-label="Close" class="absolute right-3 top-3 inline-flex size-10 items-center justify-center rounded-md border border-[#4A4B4C] border-b-4 border-b-[#141414] bg-[#313233]/90 backdrop-blur transition hover:translate-y-0.5 hover:border-b-2">✕</button>
+
+			<button type="button" data-prev aria-label="Previous image" class="absolute left-3 top-1/2 inline-flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-2xl leading-none backdrop-blur transition hover:bg-black/70">‹</button>
+			<button type="button" data-next aria-label="Next image" class="absolute right-3 top-1/2 inline-flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-2xl leading-none backdrop-blur transition hover:bg-black/70">›</button>
+		</div>
+		<div data-dots class="flex justify-center pt-3"></div>
+	</div>
+</dialog>
